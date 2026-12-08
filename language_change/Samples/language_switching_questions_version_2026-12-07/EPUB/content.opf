@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package version="3.0" unique-identifier="epub-id-1" prefix="ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/" xml:lang="en" xmlns="http://www.idpf.org/2007/opf">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:identifier id="epub-id-1">urn:uuid:54c4d1d7-3132-4d65-b32e-a636f301f428</dc:identifier>
+    <dc:title id="epub-title-1">Language Switching Samples version 7 December 2026</dc:title>
+    <meta property="title-type" refines="#epub-title-1">main</meta>
+    <dc:date id="epub-date">2026-12-07</dc:date>
+    <dc:language>en</dc:language>
+    <dc:creator id="epub-creator-1">Richard Orme</dc:creator>
+    <meta property="dcterms:modified">2026-12-07T17:00:00Z</meta>
+    <meta property="schema:accessibilitySummary">This publication has structural navigation and a table of contents. Text in French is marked with its language so that assistive technologies can switch to a suitable voice. Each audio example is followed by the full text of the story it reads.</meta>
+    <meta property="schema:accessMode">textual</meta>
+    <meta property="schema:accessMode">auditory</meta>
+    <meta property="schema:accessModeSufficient">textual,auditory</meta>
+    <meta property="schema:accessibilityFeature">structuralNavigation</meta>
+    <meta property="schema:accessibilityFeature">displayTransformability</meta>
+    <meta property="schema:accessibilityFeature">readingOrder</meta>
+    <meta property="schema:accessibilityFeature">tableOfContents</meta>
+    <meta property="schema:accessibilityFeature">unlocked</meta>
+    <meta property="schema:accessibilityHazard">noFlashingHazard</meta>
+    <meta property="schema:accessibilityHazard">noMotionSimulationHazard</meta>
+    <meta name="cover" content="cover_jpg"/>
+    <meta name="Sigil version" content="2.8.0"/>
+  </metadata>
+  <manifest>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="stylesheet1" href="styles/wordtoepub.css" media-type="text/css"/>
+    <item id="cover_xhtml" href="text/cover.xhtml" media-type="application/xhtml+xml"/>
+    <item id="cover_jpg" href="media/cover.jpg" media-type="image/jpeg" properties="cover-image"/>
+    <item id="ch001_xhtml" href="text/ch001.xhtml" media-type="application/xhtml+xml"/>
+    <item id="ch002_xhtml" href="text/ch002.xhtml" media-type="application/xhtml+xml"/>
+    <item id="about_your_reading_xhtml" href="text/about-your-reading.xhtml" media-type="application/xhtml+xml"/>
+    <item id="ch003_xhtml" href="text/ch003.xhtml" media-type="application/xhtml+xml"/>
+    <item id="ch004_xhtml" href="text/ch004.xhtml" media-type="application/xhtml+xml"/>
+    <item id="ch005_xhtml" href="text/ch005.xhtml" media-type="application/xhtml+xml"/>
+    <item id="ch006_xhtml" href="text/ch006.xhtml" media-type="application/xhtml+xml"/>
+    <item id="braille_xhtml" href="text/braille.xhtml" media-type="application/xhtml+xml"/>
+    <item id="context_navigation_control_xhtml" href="text/context-navigation-control.xhtml" media-type="application/xhtml+xml"/>
+    <item id="closing_question_xhtml" href="text/closing-question.xhtml" media-type="application/xhtml+xml"/>
+    <item id="audio0" href="audio/example_1.mp3" media-type="audio/mpeg"/>
+    <item id="audio1" href="audio/example_2.mp3" media-type="audio/mpeg"/>
+    <item id="audio2" href="audio/example_3.mp3" media-type="audio/mpeg"/>
+    <item id="audio3" href="audio/example_4.mp3" media-type="audio/mpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="cover_xhtml"/>
+    <itemref idref="ch001_xhtml"/>
+    <itemref idref="ch002_xhtml"/>
+    <itemref idref="about_your_reading_xhtml"/>
+    <itemref idref="ch003_xhtml"/>
+    <itemref idref="ch004_xhtml"/>
+    <itemref idref="ch005_xhtml"/>
+    <itemref idref="ch006_xhtml"/>
+    <itemref idref="braille_xhtml"/>
+    <itemref idref="context_navigation_control_xhtml"/>
+    <itemref idref="closing_question_xhtml"/>
+  </spine>
+  <guide>
+    <reference type="cover" title="Cover" href="text/cover.xhtml"/>
+    <reference type="toc" title="Language Switching Samples version 7 December 2026" href="nav.xhtml"/>
+  </guide>
+</package>
