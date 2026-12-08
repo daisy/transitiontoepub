@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ncx version="2005-1" xmlns="http://www.daisy.org/z3986/2005/ncx/">
+  <head>
+    <meta name="dtb:uid" content="urn:uuid:54c4d1d7-3132-4d65-b32e-a636f301f428" />
+    <meta name="dtb:depth" content="1" />
+    <meta name="dtb:totalPageCount" content="0" />
+    <meta name="dtb:maxPageNumber" content="0" />
+  </head>
+  <docTitle>
+    <text>Language Switching Samples version 7 December 2026</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="navPoint-1">
+      <navLabel>
+        <text></text>
+      </navLabel>
+      <content src="text/ch001.xhtml" />
+      <navPoint id="navPoint-2">
+        <navLabel>
+          <text>Introduction</text>
+        </navLabel>
+        <content src="text/ch002.xhtml" />
+      </navPoint>
+      <navPoint id="navPoint-about-your-reading">
+        <navLabel>
+          <text>About your reading</text>
+        </navLabel>
+        <content src="text/about-your-reading.xhtml" />
+      </navPoint>
+      <navPoint id="navPoint-3">
+        <navLabel>
+          <text>Example 1: Second language spoken using wrong voice</text>
+        </navLabel>
+        <content src="text/ch003.xhtml" />
+      </navPoint>
+      <navPoint id="navPoint-4">
+        <navLabel>
+          <text>Example 2: Second language not spoken</text>
+        </navLabel>
+        <content src="text/ch004.xhtml" />
+      </navPoint>
+      <navPoint id="navPoint-5">
+        <navLabel>
+          <text>Example 3: Second language spoken using wrong voice, with warning</text>
+        </navLabel>
+        <content src="text/ch005.xhtml" />
+      </navPoint>
+      <navPoint id="navPoint-6">
+        <navLabel>
+          <text>Example 4: Second language spoken with correct voice</text>
+        </navLabel>
+        <content src="text/ch006.xhtml" />
+      </navPoint>
+      <navPoint id="navPoint-braille">
+        <navLabel>
+          <text>Braille</text>
+        </navLabel>
+        <content src="text/braille.xhtml" />
+      </navPoint>
+      <navPoint id="navPoint-context-navigation-control">
+        <navLabel>
+          <text>Context, navigation and user control</text>
+        </navLabel>
+        <content src="text/context-navigation-control.xhtml" />
+      </navPoint>
+      <navPoint id="navPoint-closing-question">
+        <navLabel>
+          <text>Closing question</text>
+        </navLabel>
+        <content src="text/closing-question.xhtml" />
+      </navPoint>
+    </navPoint>
+  </navMap>
+</ncx>
